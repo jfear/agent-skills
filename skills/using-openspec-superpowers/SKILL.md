@@ -52,4 +52,4 @@ Urgency never bypasses branch isolation, review of planning artifacts, testing, 
 
 ## Closeout
 
-Complete `verify.md` with scenario coverage, commands/results, review conclusions, residual risks, and archive readiness. Never commit `.agent-work/`. Preserve the worktree until the owner chooses integration; then archive and clean it up with the project's supported worktree tool.
+Complete `verify.md` with scenario coverage, commands/results, review conclusions, residual risks, and an explicit `READY` archive verdict. Before offering archive, inspect the active change and stop if `verify.md` is missing or its verdict is not `READY`; OpenSpec itself does not enforce this archive precondition. Never commit `.agent-work/`. Preserve the worktree until the owner chooses integration; then archive and clean it up with the project's supported worktree tool.
